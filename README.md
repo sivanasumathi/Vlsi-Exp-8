@@ -174,6 +174,7 @@ endmodule
 
 ## Simulation Results
 
+<img width="1600" height="900" alt="gitup exp no 8 image" src="https://github.com/user-attachments/assets/b082598e-ebbc-431d-b3e2-c73c9a2d79b5" />
 
 
 
